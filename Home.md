@@ -1,0 +1,1 @@
+prevent iframe from being stripped off
